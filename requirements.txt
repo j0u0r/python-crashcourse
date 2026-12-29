@@ -1,0 +1,5 @@
+# Only the NumPy, pandas and Matplotlib exercises need these.
+# Everything else runs on plain Python.
+numpy
+pandas
+matplotlib

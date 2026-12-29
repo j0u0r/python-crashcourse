@@ -1,0 +1,9 @@
+,name,city,cups_per_day,price,rating,roasts_own
+SG1,Tide & Bean,Singapore,340,6.5,4.6,True
+SG2,Corner Kopi,Singapore,620,1.8,4.8,False
+MY1,Rimba Roasters,Kuala Lumpur,280,4.2,4.4,True
+MY2,Kopitiam Jaya,Penang,540,1.2,4.7,False
+JP1,Slow Drip,Kyoto,90,7.0,4.9,True
+JP2,Platform 9 Coffee,Tokyo,710,3.9,4.1,False
+IT1,Bar Aurora,Naples,830,1.4,4.5,False
+BR1,Serra Alta,Sao Paulo,410,2.6,4.3,True
